@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0a0a23; /* matches your hero section's dark shade */
+  margin: 0;
+}
+
+/* Add this to your global stylesheet */
+.text-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.2px white;
+  text-stroke: 1.2px white;
+}
+
+.text-outline-hover {
+  color: transparent;
+  -webkit-text-stroke: 1.2px white;
+  text-stroke: 1.2px white;
+}
+
+.text-outline-hover:hover {
+  -webkit-text-stroke: 1.2px #0ea5e9; /* sky-500 */
+}
+
+.text-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.5px white;
+  text-stroke: 1.5px white;
+}
